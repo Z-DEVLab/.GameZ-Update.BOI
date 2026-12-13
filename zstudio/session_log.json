@@ -1,0 +1,646 @@
+{
+  "app": "ZStudio",
+  "exportedAt": "2026-12-13T04:54:40.457Z",
+  "activity": [
+    {
+      "id": "1797048221279-lk3vc",
+      "time": 1797048221279,
+      "type": "table",
+      "module": "slk",
+      "label": "Pet.slk",
+      "detail": "slk.dat"
+    },
+    {
+      "id": "1797048162535-ym24g",
+      "time": 1797048162535,
+      "type": "table",
+      "module": "slk",
+      "label": "Pet.slk",
+      "detail": "slk.dat"
+    },
+    {
+      "id": "1797048046594-3tpdm",
+      "time": 1797048046594,
+      "type": "table",
+      "module": "slk",
+      "label": "Pet.slk",
+      "detail": "slk.dat"
+    },
+    {
+      "id": "1797048008248-ylfpu",
+      "time": 1797048008248,
+      "type": "table",
+      "module": "slk",
+      "label": "Pet.slk",
+      "detail": "slk.dat"
+    },
+    {
+      "id": "1797047578843-d70am",
+      "time": 1797047578843,
+      "type": "table",
+      "module": "slk",
+      "label": "Pet.slk",
+      "detail": "slk.dat"
+    },
+    {
+      "id": "1797047540331-leo0z",
+      "time": 1797047540331,
+      "type": "table",
+      "module": "slk",
+      "label": "Pet.slk",
+      "detail": "slk.dat"
+    },
+    {
+      "id": "1797047486091-7w9yj",
+      "time": 1797047486091,
+      "type": "table",
+      "module": "slk",
+      "label": "Pet.slk",
+      "detail": "slk.dat"
+    },
+    {
+      "id": "1797047288769-8oy5x",
+      "time": 1797047288769,
+      "type": "table",
+      "module": "slk",
+      "label": "Pet.slk",
+      "detail": "slk.dat"
+    },
+    {
+      "id": "1797047191638-1cgta",
+      "time": 1797047191638,
+      "type": "table",
+      "module": "slk",
+      "label": "Pet.slk",
+      "detail": "slk.dat"
+    },
+    {
+      "id": "1797047163491-pfb6t",
+      "time": 1797047163491,
+      "type": "table",
+      "module": "slk",
+      "label": "Pet.slk",
+      "detail": "slk.dat"
+    },
+    {
+      "id": "1797047144812-zxynu",
+      "time": 1797047144812,
+      "type": "table",
+      "module": "slk",
+      "label": "Pet.slk",
+      "detail": "slk.dat"
+    },
+    {
+      "id": "1796906040303-o2nwj",
+      "time": 1796906040303,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save security.rs",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (3624803)"
+    },
+    {
+      "id": "1796572807032-3pm92",
+      "time": 1796572807032,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save admin.shared.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (0d4e9ae)"
+    },
+    {
+      "id": "1796572745406-p8qyc",
+      "time": 1796572745406,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save color.util.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (0bf575f)"
+    },
+    {
+      "id": "1796572559368-fsdet",
+      "time": 1796572559368,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save binary.util.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (f22c665)"
+    },
+    {
+      "id": "1796568255370-wosjz",
+      "time": 1796568255370,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save Teleport.s",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (f64180e)"
+    },
+    {
+      "id": "1796568249377-jtm6q",
+      "time": 1796568249377,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save Exit.s",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (59c909a)"
+    },
+    {
+      "id": "1796568245800-8eco6",
+      "time": 1796568245800,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save npctest.s",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (95b1616)"
+    },
+    {
+      "id": "1796567479461-bz7o9",
+      "time": 1796567479461,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save update.rs",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (d9a34ed)"
+    },
+    {
+      "id": "1796567235821-xmk3u",
+      "time": 1796567235821,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save auth.control.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (34594ee)"
+    },
+    {
+      "id": "1796567208990-1p6ar",
+      "time": 1796567208990,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save auth.control.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (789dbbf)"
+    },
+    {
+      "id": "1796563802701-23mby",
+      "time": 1796563802701,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save vite.config.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (7f31a83)"
+    },
+    {
+      "id": "1796563800570-w3lzy",
+      "time": 1796563800570,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save msg.service.test.mjs",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (189603b)"
+    },
+    {
+      "id": "1796563798157-5hhd9",
+      "time": 1796563798157,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save auth.flow.test.mjs",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (8ed55fe)"
+    },
+    {
+      "id": "1796563795260-alj7n",
+      "time": 1796563795260,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save article.view.test.mjs",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (7dd6191)"
+    },
+    {
+      "id": "1796563792404-bfar7",
+      "time": 1796563792404,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save api.config.test.mjs",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (90ce631)"
+    },
+    {
+      "id": "1796563790360-bxzkp",
+      "time": 1796563790360,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save tauri.conf.json",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (136b087)"
+    },
+    {
+      "id": "1796563788261-9rddx",
+      "time": 1796563788261,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save update.rs",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (cdb0fd2)"
+    },
+    {
+      "id": "1796563783818-4n48q",
+      "time": 1796563783818,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save security.rs",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (a609539)"
+    },
+    {
+      "id": "1796563780848-h0u74",
+      "time": 1796563780848,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save main.rs",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (c2fbcf0)"
+    },
+    {
+      "id": "1796563778043-2ymjx",
+      "time": 1796563778043,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save lib.rs",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (35d6b27)"
+    },
+    {
+      "id": "1796563775573-vfwoo",
+      "time": 1796563775573,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save windows-schema.json",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (38d0b2c)"
+    },
+    {
+      "id": "1796563772092-ih4ik",
+      "time": 1796563772092,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save desktop-schema.json",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (1d848db)"
+    },
+    {
+      "id": "1796563768149-1b122",
+      "time": 1796563768149,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save capabilities.json",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (73572fb)"
+    },
+    {
+      "id": "1796563765925-r13mg",
+      "time": 1796563765925,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save acl-manifests.json",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (09140dd)"
+    },
+    {
+      "id": "1796563762530-216r4",
+      "time": 1796563762530,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save default.json",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (d3fcc20)"
+    },
+    {
+      "id": "1796563760343-jplts",
+      "time": 1796563760343,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save build.rs",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (cfda2a5)"
+    },
+    {
+      "id": "1796563757966-bwlgc",
+      "time": 1796563757966,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save markdown.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (74b2f27)"
+    },
+    {
+      "id": "1796563755150-ziixh",
+      "time": 1796563755150,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save class.helper.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (ca4350a)"
+    },
+    {
+      "id": "1796563752987-8i5kx",
+      "time": 1796563752987,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save avatar.helper.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (5d2f482)"
+    },
+    {
+      "id": "1796563750459-v7zoz",
+      "time": 1796563750459,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save article.view.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (9a209d8)"
+    },
+    {
+      "id": "1796563748133-ct3u5",
+      "time": 1796563748133,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save update.service.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (0e0ed95)"
+    },
+    {
+      "id": "1796563745858-614ew",
+      "time": 1796563745858,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save tooltip.service.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (6a8144a)"
+    },
+    {
+      "id": "1796563743537-tlq9n",
+      "time": 1796563743537,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save session.token.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (bbea2d4)"
+    },
+    {
+      "id": "1796563741184-iazpu",
+      "time": 1796563741184,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save session.service.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (e18b9f5)"
+    },
+    {
+      "id": "1796563738745-4nhtl",
+      "time": 1796563738745,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save rank.service.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (fe06a19)"
+    },
+    {
+      "id": "1796563736458-jb6wu",
+      "time": 1796563736458,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save pcid.service.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (23c8b37)"
+    },
+    {
+      "id": "1796563734185-nbpdq",
+      "time": 1796563734185,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save msg.sound.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (1b29914)"
+    },
+    {
+      "id": "1796563731453-vmuad",
+      "time": 1796563731453,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save msg.service.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (9658e35)"
+    },
+    {
+      "id": "1796563729247-6eoyz",
+      "time": 1796563729247,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save msg.catalog.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (bcb51a8)"
+    },
+    {
+      "id": "1796563726974-yr9pd",
+      "time": 1796563726974,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save endpoints.service.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (1bf69cd)"
+    },
+    {
+      "id": "1796563724721-e25ca",
+      "time": 1796563724721,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save auth.service.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (490c97b)"
+    },
+    {
+      "id": "1796563722693-rzw06",
+      "time": 1796563722693,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save auth.flow.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (bd247aa)"
+    },
+    {
+      "id": "1796563719902-hvhvg",
+      "time": 1796563719902,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save auth.errors.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (870137c)"
+    },
+    {
+      "id": "1796563717075-91282",
+      "time": 1796563717075,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save article.service.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (07c47be)"
+    },
+    {
+      "id": "1796563714897-ddx58",
+      "time": 1796563714897,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save api.service.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (7c17a9b)"
+    },
+    {
+      "id": "1796563698681-o1hl9",
+      "time": 1796563698681,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save package.json",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (304be6a)"
+    },
+    {
+      "id": "1796563696420-cicbs",
+      "time": 1796563696420,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save package-lock.json",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (ef4db88)"
+    },
+    {
+      "id": "1796562397611-pa7yz",
+      "time": 1796562397611,
+      "type": "table",
+      "module": "slk",
+      "label": "Pet.slk",
+      "detail": "slk.dat"
+    },
+    {
+      "id": "1796561839464-2zjke",
+      "time": 1796561839464,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save L45.s",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (d57880f)"
+    },
+    {
+      "id": "1796561830013-nea95",
+      "time": 1796561830013,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save L30.s",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (3d90be2)"
+    },
+    {
+      "id": "1796561779766-52fud",
+      "time": 1796561779766,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save L30.s",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (782d203)"
+    },
+    {
+      "id": "1796553224252-a863z",
+      "time": 1796553224252,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save home.router.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (551d3ee)"
+    },
+    {
+      "id": "1796545788595-2pdzo",
+      "time": 1796545788595,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save server-status-snapshot.json",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (d61f8c2)"
+    },
+    {
+      "id": "1796545579945-02awx",
+      "time": 1796545579945,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save server.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (38e1466)"
+    },
+    {
+      "id": "1796545492682-f63bz",
+      "time": 1796545492682,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save game.control.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (61bc9c8)"
+    },
+    {
+      "id": "1796545474427-okog0",
+      "time": 1796545474427,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save auth.control.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (14ba0e0)"
+    },
+    {
+      "id": "1796545015443-uriwe",
+      "time": 1796545015443,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save api.config.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (3f3def2)"
+    },
+    {
+      "id": "1796268005214-ztu2p",
+      "time": 1796268005214,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save encrypt.config.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (6cb0499)"
+    },
+    {
+      "id": "1796268001998-0elzs",
+      "time": 1796268001998,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save auth.control.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (1810366)"
+    },
+    {
+      "id": "1796267307067-bx8fa",
+      "time": 1796267307067,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save server.js",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (fcd5fba)"
+    },
+    {
+      "id": "1796266683867-umxnt",
+      "time": 1796266683867,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save .env",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (7548ea4)"
+    },
+    {
+      "id": "1796136483738-19kgt",
+      "time": 1796136483738,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save Npc.s",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (515e23a)"
+    },
+    {
+      "id": "1796136466183-sc5m8",
+      "time": 1796136466183,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save BossStage2.s",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (8cd2e28)"
+    },
+    {
+      "id": "1796087386902-lae7w",
+      "time": 1796087386902,
+      "type": "table",
+      "module": "slk",
+      "label": "Pet.slk",
+      "detail": "slk.dat"
+    },
+    {
+      "id": "1796085139962-aehub",
+      "time": 1796085139962,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save Ectype.Test.s",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (7b08308)"
+    },
+    {
+      "id": "1796085135622-im0im",
+      "time": 1796085135622,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save Studio.Test.s",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (e3f86c3)"
+    },
+    {
+      "id": "1796051854210-meona",
+      "time": 1796051854210,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save Ectype.Test.s",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (c21d2d9)"
+    },
+    {
+      "id": "1796051122486-t59hx",
+      "time": 1796051122486,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save Studio.Test.s",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (d988db7)"
+    },
+    {
+      "id": "1796050738357-8uelw",
+      "time": 1796050738357,
+      "type": "backup",
+      "module": "ide",
+      "label": "GitHub: Pre-save Enter.s",
+      "detail": "1 file(s) -> Z-DEVLab/GameZ-Backup (2eb1e1c)"
+    }
+  ]
+}
